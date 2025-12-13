@@ -1,0 +1,15 @@
+jobmanager.rpc.address: jobmanager
+jobmanager.rpc.port: 6123
+jobmanager.memory.process.size: 1600m
+taskmanager.memory.process.size: 1728m
+taskmanager.numberOfTaskSlots: 2
+parallelism.default: 1
+jobmanager.execution.failover-strategy: region
+state.backend: rocksdb
+state.checkpoints.dir: file:///opt/flink/checkpoints
+state.savepoints.dir: file:///opt/flink/savepoints
+state.checkpoints.num-retained: 1
+execution.checkpointing.interval: 30000
+execution.checkpointing.mode: EXACTLY_ONCE
+rest.address: 0.0.0.0
+rest.bind-address: 0.0.0.0

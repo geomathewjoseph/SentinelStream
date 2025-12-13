@@ -1,0 +1,13 @@
+{
+    "title": "SentinelStream Overview",
+    "panels": [
+        {
+            "title": "Active Incidents",
+            "type": "stat"
+        },
+        {
+            "title": "Event Throughput",
+            "type": "graph"
+        }
+    ]
+}

@@ -1,0 +1,25 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: sentinel-config
+  namespace: sentinelstream
+data:
+  # Kafka Config
+  KAFKA_BROKERS: "kafka-0.kafka-headless.sentinelstream.svc.cluster.local:9092"
+  KAFKA_ZOOKEEPER_CONNECT: "zookeeper-0.zookeeper-headless.sentinelstream.svc.cluster.local:2181"
+  
+  # Database Config
+  DB_HOST: "postgresql"
+  DB_PORT: "5432"
+  DB_NAME: "sentinelstream"
+  
+  # Redis Config
+  REDIS_HOST: "redis"
+  REDIS_PORT: "6379"
+  
+  # Flink Config
+  FLINK_JOBMANAGER_HOST: "flink-jobmanager"
+  FLINK_JOBMANAGER_RPC_PORT: "6123"
+  
+  # NiFi Config
+  NIFI_WEB_HTTP_PORT: "8080"
